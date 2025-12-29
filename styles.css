@@ -1,0 +1,104 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  font-family: Georgia, serif;
+  background: #111;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* căn giữa */
+.wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+
+/* nút mở thiệp */
+.open-btn {
+  padding: 16px 44px;
+  border-radius: 40px;
+  border: none;
+  background: white;
+  color: #111;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.open-btn:hover {
+  transform: scale(1.05);
+}
+
+/* card thông tin */
+.card {
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(8px);
+  padding: 40px 30px;
+  border-radius: 20px;
+  text-align: center;
+  max-width: 520px;
+  width: 90%;
+}
+
+/* ẨN BAN ĐẦU */
+.info {
+  opacity: 0;
+  transform: translateY(20px);
+  pointer-events: none;
+  transition: 1s ease;
+}
+
+/* HIỆN SAU KHI BẤM */
+.info.show {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+/* chữ */
+.title {
+  letter-spacing: 3px;
+  opacity: 0.8;
+  margin-bottom: 12px;
+}
+
+h1 {
+  font-size: 2.4rem;
+  margin-bottom: 15px;
+}
+
+.time {
+  margin-bottom: 20px;
+  font-size: 1.1rem;
+}
+
+.message {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+/* 📱 mobile */
+@media (max-width: 600px) {
+  h1 { font-size: 2rem; }
+  .message { font-size: 1rem; }
+}
+body {
+  font-family: "Playfair Display", "Times New Roman", serif;
+}
+.gif {
+  width: 120px;
+  margin-top: 20px;
+}
+.gof {
+  width: 240px;
+  margin-top: 40px;
+}
